@@ -8,21 +8,20 @@
 	<!-- bean definitions here -->
 
 
-	<bean name="add1" class="seekho.spring.model.Address">
+	<bean name="address1" class="seekho.spring.model.Address">
 		<property name="city" value="Bareilly" />
 		<property name="state" value="UttarPradesh" />	
 	</bean>
 
-	<bean name="emp1" class="seekho.spring.model.Employee">
+	<bean name="emp1" class="seekho.spring.model.Employee" autowire="byType">
 	
 		<property name="id" value="101" />
 		<property name="name" value="Arshad" />
 		<property name="gender" value="Male" />
-		<property name="address" ref="add1" />
-		
+				
 	</bean>
 	
-	<bean name="add2" class="seekho.spring.model.Address">
+	<!--<bean name="add2" class="seekho.spring.model.Address">
 		<constructor-arg name="city" value="Noida" />
 		<constructor-arg name="state" value="UP" />	
 	</bean>
@@ -33,7 +32,7 @@
 		<constructor-arg name="gender" value="Male" />
 		<constructor-arg name="address" ref="add2" />
 	</bean>
-	
+	-->
 	
 	
 
