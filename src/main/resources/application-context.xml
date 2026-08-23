@@ -8,8 +8,7 @@
 	<!-- bean definitions here -->
 
 
-	<bean name="emp1" class="seekho.spring.model.Employee">
-	
+	<bean name="emp1" class="seekho.spring.model.Employee" scope="singleton">
 		<property name="id" value="101" />
 		<property name="name" value="Arshad" />
 		<property name="gender" value="Male" />
