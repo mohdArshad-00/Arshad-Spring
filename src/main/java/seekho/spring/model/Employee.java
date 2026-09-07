@@ -1,13 +1,22 @@
 package seekho.spring.model;
 
+import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.context.annotation.Primary;
+import org.springframework.stereotype.Component;
+
+@Component
+@Primary
 public class Employee {
 	
 	private int id;
 	private String name, gender;
 	
+	@Autowired
+	private IAddress address;
 	
 	public Employee() {
 		super();
+		id=119;
 		System.out.println("Employee.Employee()");
 	}
 	
@@ -20,6 +29,14 @@ public class Employee {
 		System.out.println("Employee.Employee(3)");
 	}
 	
+		
+	public IAddress getAddress() {
+		return address;
+	}
+
+	public void setAddress(IAddress address) {
+		this.address = address;
+	}
 	
 	public int getId() {
 		return id;
@@ -41,18 +58,11 @@ public class Employee {
 	public void setGender(String gender) {
 		this.gender = gender;
 		System.out.println("Employee.setGender()");
-
 	}
-	
-	
+
 	@Override
 	public String toString() {
-		return "Employee [id=" + id + ", name=" + name + ", gender=" + gender + "]";
+		return "Employee [id=" + id + ", name=" + name + ", gender=" + gender + ", address=" + address + "]";
 	}
-	
-	
-	
-	
-	
 
 }
